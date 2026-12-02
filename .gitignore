@@ -1,3 +1,25 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native builds
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Testing & coverage
+coverage/
+
 # Environment & secrets
 .env
 .env.*
@@ -17,5 +39,6 @@ Thumbs.db
 
 # Logs & temporary files
 *.log
+npm-debug.log*
 tmp/
 temp/

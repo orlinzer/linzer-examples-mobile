@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Linzer Mobile Example",
+    "slug": "linzer-examples-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "linzer-mobile",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
